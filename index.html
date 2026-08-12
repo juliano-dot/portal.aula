@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dev Atelier</title>
+    <meta
+      name="description"
+      content="Portal de estudo para programação com uma estética de atelier e costura."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-wrap">
+          <div class="brand-mark">D</div>
+          <div>
+            <p class="eyebrow">dev atelier</p>
+            <h1>Dev Atelier</h1>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#inicio">Início</a>
+          <a href="#modulos">Módulos</a>
+          <a href="#agenda">Agenda</a>
+          <a href="#progresso">Progresso</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="mini-btn" data-action="scroll" data-target="modulos">Fichas</button>
+          <button type="button" class="mini-btn" data-action="scroll" data-target="agenda">Projetos</button>
+          <button type="button" class="btn btn-primary" data-action="sprint">Novo sprint</button>
+        </div>
+      </header>
+
+      <main id="inicio">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="tag">codigo & costura</p>
+            <h2>Estude programação com precisão e estilo.</h2>
+            <p class="lead">
+              Organize suas metas, revise conceitos e aprenda desenvolvimento web com a calma de um
+              ateliê bem montado: focado, elegante e produtivo.
+            </p>
+
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" data-action="scroll" data-target="modulos">Ver módulos</button>
+              <button type="button" class="btn btn-secondary" data-action="scroll" data-target="agenda">Planejar semana</button>
+            </div>
+
+            <div class="mini-badges" aria-label="Detalhes decorativos do ateliê">
+              <span class="badge-item">agulhas</span>
+              <span class="badge-item">laços</span>
+              <span class="badge-item">botões</span>
+              <span class="badge-item">linhas</span>
+            </div>
+
+            <div class="stats" aria-label="Estatísticas do portal">
+              <div>
+                <strong>12</strong>
+                <span>módulos</span>
+              </div>
+              <div>
+                <strong>64</strong>
+                <span>exercícios</span>
+              </div>
+              <div>
+                <strong>6</strong>
+                <span>projetos</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel" aria-label="Resumo do sprint">
+            <div class="panel-header">
+              <span>Projeto ativo</span>
+              <span class="status-dot">●</span>
+            </div>
+
+            <div class="sewing-ornament" aria-hidden="true">
+              <span class="needle"></span>
+              <span class="thread thread-a"></span>
+              <span class="thread thread-b"></span>
+            </div>
+
+            <div class="machine-illustration" aria-label="Máquina de costura ilustrada">
+              <svg viewBox="0 0 260 180" role="img" aria-label="Máquina de costura">
+                <rect x="30" y="52" width="150" height="78" rx="12" class="body-main" />
+                <rect x="48" y="62" width="112" height="52" rx="10" class="body-inner" />
+                <rect x="170" y="66" width="40" height="32" rx="7" class="button-box" />
+                <circle cx="115" cy="118" r="11" class="wheel" />
+                <circle cx="61" cy="118" r="11" class="wheel" />
+                <rect x="175" y="120" width="28" height="28" rx="8" class="needle-plate" />
+                <path d="M90 52 L90 38 M110 52 L110 28 M130 52 L130 38" class="stitch-line" />
+                <path d="M180 18 C198 18 208 28 209 42" class="stitch-line" />
+                <path d="M188 72 L188 108 M201 72 L201 108" class="stitch-line" />
+                <path d="M40 148 L198 148" class="stitch-line" />
+                <path d="M85 35 L98 25 L111 35" class="stitch-line" />
+                <path d="M148 36 L162 24 L175 36" class="stitch-line" />
+              </svg>
+            </div>
+
+            <div class="quick-actions" aria-label="Ações rápidas">
+              <button type="button" class="tiny-btn" data-action="scroll" data-target="modulos">Módulos</button>
+              <button type="button" class="tiny-btn" data-action="scroll" data-target="agenda">Agenda</button>
+              <button type="button" class="tiny-btn" data-action="sprint">Reset</button>
+            </div>
+
+            <div class="soft-charms" aria-hidden="true">
+              <span class="charm charm-1"></span>
+              <span class="charm charm-2"></span>
+              <span class="charm charm-3"></span>
+            </div>
+
+            <div class="mini-metrics">
+              <div>
+                <span class="mini-label">Sprint</span>
+                <strong>04</strong>
+              </div>
+              <div>
+                <span class="mini-label">Progresso</span>
+                <strong>81%</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="toolbar-strip" aria-label="Ações rápidas do portal">
+          <button type="button" class="toolbar-btn" data-action="scroll" data-target="modulos">Fichas</button>
+          <button type="button" class="toolbar-btn" data-action="scroll" data-target="agenda">Cronograma</button>
+          <button type="button" class="toolbar-btn" data-action="scroll" data-target="progresso">Desempenho</button>
+          <button type="button" class="toolbar-btn" data-action="sprint">Atualizar</button>
+        </section>
+
+        <section id="modulos" class="section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">trilhas</p>
+              <h3>Roteiros de estudo</h3>
+            </div>
+            <a href="#">Ver tudo</a>
+          </div>
+
+          <div class="card-grid">
+            <article class="study-card accent-rose">
+              <div class="card-top">
+                <span class="pill">HTML & CSS</span>
+                <span class="icon">✂</span>
+              </div>
+              <h4>Layout e estrutura</h4>
+              <p>Crie interfaces elegantes, semânticas e bem organizadas para cada projeto.</p>
+              <div class="card-footer">
+                <span>4 aulas</span>
+                <strong>+22%</strong>
+              </div>
+            </article>
+
+            <article class="study-card accent-gold">
+              <div class="card-top">
+                <span class="pill">JavaScript</span>
+                <span class="icon">⌘</span>
+              </div>
+              <h4>Lógica e interações</h4>
+              <p>Domine eventos, arrays, funções e renderização para dar vida ao projeto.</p>
+              <div class="card-footer">
+                <span>5 aulas</span>
+                <strong>+31%</strong>
+              </div>
+            </article>
+
+            <article class="study-card accent-olive">
+              <div class="card-top">
+                <span class="pill">Back-end</span>
+                <span class="icon">✧</span>
+              </div>
+              <h4>APIs e banco</h4>
+              <p>Conecte dados, entenda fluxos e transforme seu código em algo funcional.</p>
+              <div class="card-footer">
+                <span>3 aulas</span>
+                <strong>+19%</strong>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block split-layout">
+          <div id="agenda" class="agenda-panel">
+            <div class="section-heading compact">
+              <div>
+                <p class="eyebrow">agenda</p>
+                <h3>Rotina de estudo</h3>
+              </div>
+            </div>
+
+            <ul id="scheduleList" class="schedule-list" aria-live="polite"></ul>
+          </div>
+
+          <aside id="progresso" class="progress-panel">
+            <div class="section-heading compact">
+              <div>
+                <p class="eyebrow">progresso</p>
+                <h3>Metas da semana</h3>
+              </div>
+            </div>
+
+            <div class="ring-wrap">
+              <div class="ring-chart" data-progress="81">
+                <div class="ring-inner">
+                  <strong>81%</strong>
+                  <span>completo</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="progress-list">
+              <div>
+                <label>HTML/CSS</label>
+                <div class="bar"><span style="width: 86%"></span></div>
+              </div>
+              <div>
+                <label>JavaScript</label>
+                <div class="bar"><span style="width: 74%"></span></div>
+              </div>
+              <div>
+                <label>Projetos</label>
+                <div class="bar"><span style="width: 68%"></span></div>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section-block notes">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">atelier</p>
+              <h3>Dicas para manter a linha</h3>
+            </div>
+          </div>
+
+          <div class="tip-grid">
+            <article class="tip-card">
+              <span class="tip-mark">01</span>
+              <h4>Divida em blocos</h4>
+              <p>Estude por ciclos de 45 minutos para manter foco sem perder a clareza mental.</p>
+            </article>
+            <article class="tip-card">
+              <span class="tip-mark">02</span>
+              <h4>Revise o código</h4>
+              <p>O acabamento do projeto é tão importante quanto a lógica inicial: teste, limpe e refatore.</p>
+            </article>
+            <article class="tip-card">
+              <span class="tip-mark">03</span>
+              <h4>Documente tudo</h4>
+              <p>Escrever comentários e anotações funciona como uma costura: mantém tudo conectado.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
